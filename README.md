@@ -7,9 +7,9 @@
 
 Task-level AI automation risk self-assessment for career planning.
 
-**30 秒核心结论：** 工作任务 AI 不可替代指数（先取整、后取补） · 12 个工作角色分类 · 个人贡献与 7 天内可启动作品梳理 · CC BY-NC 4.0 免费开源 0 元 · 更新于 2026-11-21。
+**第一次使用可以这样试**　选一项每周都做的任务，写出输入、交付物和需要你判断的环节。报告会用这些材料解释“工作任务 AI 不可替代指数”。本项目按 [CC BY-NC 4.0](LICENSE) 授权非商业使用。
 
-**一键安装 / 收藏：** `npx skills add ouxxyy/ouba-classmate --skill mbai` ｜ `claude plugin marketplace add ouxxyy/ouba-classmate` ｜ `gh api -X PUT /user/starred/ouxxyy/mbai`
+**安装：** `npx skills add ouxxyy/ouba-classmate --skill mbai`
 
 **开始使用：** [两种使用方式](#quick-start) · [工作任务示例](#quick-example)。
 
