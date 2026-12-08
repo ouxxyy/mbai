@@ -18,6 +18,17 @@ Task-level AI automation risk self-assessment for career planning.
 [按任务浏览欧八同学的全部工具](https://github.com/ouxxyy/ouba-classmate#按需求找)；如果本项目有帮助，欢迎收藏当前仓库。
 <!-- discovery:end -->
 
+<!-- facts:start -->
+### 30 秒速览（At a Glance · 更新于 2026-12-08）
+
+| 维度 | 真实能力与边界 |
+| --- | --- |
+| 核心产出 | 拆解日常工作任务的「工作任务 AI 不可替代指数」与个人贡献证据缺口，并支持 4 视角决策复盘 |
+| 免安装在线自测 | [2 分钟浏览器本地 MBAI 自评](https://albertou.redboook.cn/tools/ai-replaceability.html?utm_source=github&utm_medium=readme_facts) · [传统 PM 转 AI PM 迁移指南](https://albertou.redboook.cn/guides/pm-to-ai-pm.html) |
+| 许可与边界 | CC BY-NC 4.0（限个人非商业使用），用于职业反思与转型准备，非裁员预测或就业概率 |
+| 安装与收藏 | `npx skills add ouxxyy/ouba-classmate --skill mbai` · [完整求职套件 ouba-classmate](https://github.com/ouxxyy/ouba-classmate) |
+<!-- facts:end -->
+
 <!-- hero:start -->
 
 <p>
